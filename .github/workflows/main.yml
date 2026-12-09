@@ -43,6 +43,7 @@ jobs:
           HttpAiClient.kt|app/src/main/java/com/amine/app/ai/HttpAiClient.kt
           PlanParser.kt|app/src/main/java/com/amine/app/ai/PlanParser.kt
           Prompts.kt|app/src/main/java/com/amine/app/ai/Prompts.kt
+          AgentMemory.kt|app/src/main/java/com/amine/app/assistant/AgentMemory.kt
           AmineAccessibilityService.kt|app/src/main/java/com/amine/app/assistant/AmineAccessibilityService.kt
           AssistantBrain.kt|app/src/main/java/com/amine/app/assistant/AssistantBrain.kt
           AssistantCard.kt|app/src/main/java/com/amine/app/assistant/AssistantCard.kt
